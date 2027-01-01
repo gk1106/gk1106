@@ -68,7 +68,6 @@
 <a href="https://topmate.io/ganeshkumar_v/" target="_blank"><img src="https://img.shields.io/badge/Topmate-19C6C1?style=for-the-badge&logo=topmate&logoColor=white" alt="topmate" /></a>
 <a href="https://www.buymeacoffee.com/gk753778t" target="_blank"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="buymeacoffee" /></a>
 </p>
-
 <p align="left">
 <img src="https://komarev.com/ghpvc/?username=GK1106&label=Profile+Views&color=2F74C0&style=for-the-badge" alt="profile views" />
 </p>
